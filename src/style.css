@@ -1,0 +1,215 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-image: linear-gradient(#2E9AFF, #F498AD);
+}
+
+header {
+  /* display: flexbox; */
+  /* position: relative; */
+  border: 1px solid green;
+  padding: 5px;
+  margin-bottom: 5px;
+  justify-content: center;
+}
+
+main {
+  align-self: center;
+  border: 1px solid green;
+  margin: 5px auto;
+  min-height: 720px;
+  min-width: auto;
+  padding: 0px 5px;
+
+}
+
+footer {
+  margin-top: auto;
+  border: 1px solid green;
+  font-size: 14px;
+  padding: 15px 10px;
+  text-align: center;
+}
+
+.PageName {
+  font-size: 50px;
+  text-align: center;
+  margin-top: -80px;
+  margin-bottom: -75px;
+  color: rgb(68, 31, 137);
+  text-shadow: 5px 2px 10px;
+}
+
+.menu {
+  font-weight: 700;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 5px;
+}
+
+#button1 {
+  position: relative;
+  transform: scale(2);
+  left: 50px;
+  background-color: #eed3f7;
+}
+
+.button {   
+  text-align: center;
+  font-size: 40px;
+  background-color: rgb(109, 178, 239);
+  color: black;
+  border: 2px solid rebeccapurple;
+  border-radius: 10px;
+  padding: 5px;
+  transition: transform 1.5s;
+  /* transition-delay: 150ms; */
+
+}
+
+.button:link {
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: green;
+  color: #eed3f7;
+  transition: background-color 0.2s linear;
+  transform: scale(1.2);
+  margin: auto 30px;
+}
+
+.button:active {
+  color: brown;
+}
+
+/* form {
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+  border: 1px solid green;
+  color: rgb(16, 16, 68);
+  font-size: 20px;
+  padding: 15px 10px;
+}
+
+form label {
+
+  column-gap: 10px;
+  align-items: center;
+  font-weight: bold;
+}
+
+form label input {
+  border: none;
+  border-radius: 4px;
+  background-color: antiquewhite;
+}
+
+#form button {
+  border-radius: 4px;
+  font-size: 20px;
+  background-color: antiquewhite;
+} */
+
+/* Неупорядочный список */
+#listUL {
+  list-style: circle;
+  list-style-position: inside;
+  /* list-style-image: url('rocket.png'); */
+}
+
+/* Упорядочный список */
+#listOL {
+  text-transform: uppercase;
+  list-style-type: upper-roman;
+}
+
+
+
+.test {
+  border: 5px solid rgb(25, 33, 169);
+  font-size: 50px;
+  color: black;
+}
+
+#element1 {
+  position: relative;
+  z-index: 5;
+  left: 500px;
+  top: 250px;
+  width: 100px;
+  height: 100px;
+  padding: 25px;
+  border: 10px solid #FFFFFF;
+  background-color: #F498AD;
+  transition: background-color 5s;
+}
+
+#element1:hover {
+  background-color: aqua;
+  transform: rotate(40deg);
+  transform-origin: bottom right;
+  /* transform: scale(2); */
+  /* transform: translate(50px,50px); */
+}
+
+#element2 {
+  position: absolute;
+  right: 30px;
+  width: 100px;
+  height: 100px;
+  padding: 25px;
+  border: 10px solid #250303;
+  background-color: #0d6826;
+  transition: width 5s, height 5s, background-color 5s;
+}
+
+#element2:hover {
+  width: 200px;
+  height: 200px;
+  background-color: #2E9AFF;
+}
+
+#element3 {
+  position: absolute;
+  left: 200px;
+  width: 100px;
+  height: 100px;
+  padding: 25px;
+  border: 10px solid #7a0606;
+  border-radius: 50%;
+  background-color:red;
+  animation: ColorChange 5s linear 2s infinite;
+}
+
+@keyframes ColorChange {
+  0% {
+    background-color: red;
+    transform: scale(1);
+  }
+  50% {
+    background-color: yellow;
+    transform: scale(2);
+  }
+  100% {
+    background-color: blue;
+    transform: scale(1);
+  }
+}
+
+#lime {
+ transition-duration: 0.5s;
+}
+
+#lime:hover {
+transform: scale(1.1);
+}
+
+#inlineFrameExample {
+  margin: 50px auto;
+}
+
